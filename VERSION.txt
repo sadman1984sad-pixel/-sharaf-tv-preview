@@ -1,0 +1,2 @@
+v169
+Sharaf Cinema catalogue filters query matching global results; non-embeddable broadcasters open official pages externally. Device playback and network verification still required.
